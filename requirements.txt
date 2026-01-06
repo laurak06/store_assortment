@@ -1,0 +1,9 @@
+django
+djangorestframework
+django-filter
+pytils
+psycopg2-binary
+gunicorn          # Продакшн-сервер (понадобится позже)
+python-decouple
+drf-spectacular
+Pillow
